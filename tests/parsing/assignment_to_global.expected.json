@@ -1,0 +1,99 @@
+{
+  "source": "assignment_to_global.la",
+  "root": {
+    "start": "0",
+    "end": "49",
+    "type": "root",
+    "subtrees": [
+      {
+        "start": "0",
+        "end": "15",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "4",
+            "end": "5",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "7",
+            "end": "10",
+            "type": "simple_type.int",
+            "subtrees": []
+          },
+          {
+            "start": "13",
+            "end": "15",
+            "type": "simple_expr.int",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "16",
+        "end": "49",
+        "type": "def_def",
+        "subtrees": [
+          {
+            "start": "20",
+            "end": "23",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "27",
+            "end": "31",
+            "type": "simple_type.unit",
+            "subtrees": []
+          },
+          {
+            "start": "34",
+            "end": "49",
+            "type": "block",
+            "subtrees": [
+              {
+                "start": "38",
+                "end": "47",
+                "type": "assignment",
+                "subtrees": [
+                  {
+                    "start": "38",
+                    "end": "39",
+                    "type": "ident",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "42",
+                    "end": "47",
+                    "type": "binary_op",
+                    "subtrees": [
+                      {
+                        "start": "44",
+                        "end": "45",
+                        "type": "op",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "42",
+                        "end": "43",
+                        "type": "simple_expr.ref",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "46",
+                        "end": "47",
+                        "type": "simple_expr.int",
+                        "subtrees": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "source": "all_defs.la",
+  "root": {
+    "start": "0",
+    "end": "537",
+    "type": "root",
+    "subtrees": [
+      {
+        "start": "0",
+        "end": "15",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "4",
+            "end": "5",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "7",
+            "end": "10",
+            "type": "simple_type.int",
+            "subtrees": []
+          },
+          {
+            "start": "13",
+            "end": "15",
+            "type": "simple_expr.int",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "16",
+        "end": "36",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "20",
+            "end": "21",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "23",
+            "end": "28",
+            "type": "simple_type.float",
+            "subtrees": []
+          },
+          {
+            "start": "31",
+            "end": "36",
+            "type": "simple_expr.float",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "37",
+        "end": "59",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "41",
+            "end": "43",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "45",
+            "end": "50",
+            "type": "simple_type.float",
+            "subtrees": []
+          },
+          {
+            "start": "53",
+            "end": "59",
+            "type": "simple_expr.float",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "60",
+        "end": "77",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "64",
+            "end": "65",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "67",
+            "end": "71",
+            "type": "simple_type.long",
+            "subtrees": []
+          },
+          {
+            "start": "74",
+            "end": "77",
+            "type": "simple_expr.long",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "78",
+        "end": "96",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "82",
+            "end": "84",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "86",
+            "end": "90",
+            "type": "simple_type.long",
+            "subtrees": []
+          },
+          {
+            "start": "93",
+            "end": "96",
+            "type": "simple_expr.long",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "98",
+        "end": "122",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "102",
+            "end": "103",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "105",
+            "end": "111",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "114",
+            "end": "122",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "123",
+        "end": "149",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "127",
+            "end": "129",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "131",
+            "end": "137",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "140",
+            "end": "149",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "150",
+        "end": "181",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "154",
+            "end": "155",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "157",
+            "end": "170",
+            "type": "compose_type.tuple2",
+            "subtrees": [
+              {
+                "start": "158",
+                "end": "161",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "163",
+                "end": "169",
+                "type": "simple_type.double",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "173",
+            "end": "181",
+            "type": "tuple2",
+            "subtrees": [
+              {
+                "start": "174",
+                "end": "176",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "178",
+                "end": "180",
+                "type": "simple_expr.int",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "182",
+        "end": "241",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "186",
+            "end": "187",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "189",
+            "end": "218",
+            "type": "compose_type.tuple3",
+            "subtrees": [
+              {
+                "start": "190",
+                "end": "197",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              },
+              {
+                "start": "199",
+                "end": "202",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "204",
+                "end": "217",
+                "type": "compose_type.tuple2",
+                "subtrees": [
+                  {
+                    "start": "205",
+                    "end": "208",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "210",
+                    "end": "216",
+                    "type": "simple_type.double",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "start": "221",
+            "end": "241",
+            "type": "tuple3",
+            "subtrees": [
+              {
+                "start": "222",
+                "end": "226",
+                "type": "simple_expr.true",
+                "subtrees": []
+              },
+              {
+                "start": "228",
+                "end": "230",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "232",
+                "end": "240",
+                "type": "tuple2",
+                "subtrees": [
+                  {
+                    "start": "233",
+                    "end": "235",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "237",
+                    "end": "239",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "242",
+        "end": "264",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "246",
+            "end": "247",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "249",
+            "end": "256",
+            "type": "simple_type.boolean",
+            "subtrees": []
+          },
+          {
+            "start": "259",
+            "end": "264",
+            "type": "simple_expr.false",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "265",
+        "end": "302",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "269",
+            "end": "270",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "272",
+            "end": "284",
+            "type": "compose_type.fun",
+            "subtrees": [
+              {
+                "start": "273",
+                "end": "276",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "280",
+                "end": "283",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "287",
+            "end": "302",
+            "type": "fun",
+            "subtrees": [
+              {
+                "start": "289",
+                "end": "295",
+                "type": "param",
+                "subtrees": [
+                  {
+                    "start": "289",
+                    "end": "290",
+                    "type": "ident",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "292",
+                    "end": "295",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  }
+                ]
+              },
+              {
+                "start": "300",
+                "end": "301",
+                "type": "simple_expr.ref",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "304",
+        "end": "327",
+        "type": "def_def",
+        "subtrees": [
+          {
+            "start": "308",
+            "end": "310",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "320",
+            "end": "323",
+            "type": "simple_type.int",
+            "subtrees": []
+          },
+          {
+            "start": "311",
+            "end": "317",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "311",
+                "end": "312",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "314",
+                "end": "317",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "326",
+            "end": "327",
+            "type": "simple_expr.ref",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "328",
+        "end": "362",
+        "type": "def_def",
+        "subtrees": [
+          {
+            "start": "332",
+            "end": "333",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "351",
+            "end": "354",
+            "type": "simple_type.int",
+            "subtrees": []
+          },
+          {
+            "start": "334",
+            "end": "340",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "334",
+                "end": "335",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "337",
+                "end": "340",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "342",
+            "end": "348",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "342",
+                "end": "343",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "345",
+                "end": "348",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "357",
+            "end": "362",
+            "type": "binary_op",
+            "subtrees": [
+              {
+                "start": "359",
+                "end": "360",
+                "type": "op",
+                "subtrees": []
+              },
+              {
+                "start": "357",
+                "end": "358",
+                "type": "simple_expr.ref",
+                "subtrees": []
+              },
+              {
+                "start": "361",
+                "end": "362",
+                "type": "simple_expr.ref",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "363",
+        "end": "450",
+        "type": "def_def",
+        "subtrees": [
+          {
+            "start": "367",
+            "end": "368",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "394",
+            "end": "401",
+            "type": "simple_type.boolean",
+            "subtrees": []
+          },
+          {
+            "start": "369",
+            "end": "379",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "369",
+                "end": "370",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "372",
+                "end": "379",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "381",
+            "end": "391",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "381",
+                "end": "382",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "384",
+                "end": "391",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "404",
+            "end": "450",
+            "type": "block",
+            "subtrees": [
+              {
+                "start": "408",
+                "end": "448",
+                "type": "if_else",
+                "subtrees": [
+                  {
+                    "start": "412",
+                    "end": "413",
+                    "type": "simple_expr.ref",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "415",
+                    "end": "420",
+                    "type": "simple_expr.false",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "426",
+                    "end": "448",
+                    "type": "if_else",
+                    "subtrees": [
+                      {
+                        "start": "430",
+                        "end": "431",
+                        "type": "simple_expr.ref",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "433",
+                        "end": "437",
+                        "type": "simple_expr.true",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "443",
+                        "end": "448",
+                        "type": "simple_expr.false",
+                        "subtrees": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "451",
+        "end": "537",
+        "type": "def_def",
+        "subtrees": [
+          {
+            "start": "455",
+            "end": "456",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "482",
+            "end": "489",
+            "type": "simple_type.boolean",
+            "subtrees": []
+          },
+          {
+            "start": "457",
+            "end": "467",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "457",
+                "end": "458",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "460",
+                "end": "467",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "469",
+            "end": "479",
+            "type": "param",
+            "subtrees": [
+              {
+                "start": "469",
+                "end": "470",
+                "type": "ident",
+                "subtrees": []
+              },
+              {
+                "start": "472",
+                "end": "479",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "492",
+            "end": "537",
+            "type": "block",
+            "subtrees": [
+              {
+                "start": "496",
+                "end": "535",
+                "type": "if_else",
+                "subtrees": [
+                  {
+                    "start": "500",
+                    "end": "501",
+                    "type": "simple_expr.ref",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "503",
+                    "end": "525",
+                    "type": "if_else",
+                    "subtrees": [
+                      {
+                        "start": "507",
+                        "end": "508",
+                        "type": "simple_expr.ref",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "510",
+                        "end": "514",
+                        "type": "simple_expr.true",
+                        "subtrees": []
+                      },
+                      {
+                        "start": "520",
+                        "end": "525",
+                        "type": "simple_expr.false",
+                        "subtrees": []
+                      }
+                    ]
+                  },
+                  {
+                    "start": "531",
+                    "end": "535",
+                    "type": "simple_expr.true",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

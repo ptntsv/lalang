@@ -1,0 +1,135 @@
+{
+  "source": "vars.la",
+  "root": {
+    "start": "0",
+    "end": "96",
+    "type": "root",
+    "subtrees": [
+      {
+        "start": "0",
+        "end": "15",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "4",
+            "end": "5",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "7",
+            "end": "10",
+            "type": "simple_type.int",
+            "subtrees": []
+          },
+          {
+            "start": "13",
+            "end": "15",
+            "type": "simple_expr.int",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "16",
+        "end": "36",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "20",
+            "end": "21",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "23",
+            "end": "28",
+            "type": "simple_type.float",
+            "subtrees": []
+          },
+          {
+            "start": "31",
+            "end": "36",
+            "type": "simple_expr.float",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "37",
+        "end": "59",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "41",
+            "end": "43",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "45",
+            "end": "50",
+            "type": "simple_type.float",
+            "subtrees": []
+          },
+          {
+            "start": "53",
+            "end": "59",
+            "type": "simple_expr.float",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "60",
+        "end": "77",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "64",
+            "end": "65",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "67",
+            "end": "71",
+            "type": "simple_type.long",
+            "subtrees": []
+          },
+          {
+            "start": "74",
+            "end": "77",
+            "type": "simple_expr.long",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "78",
+        "end": "96",
+        "type": "var_def",
+        "subtrees": [
+          {
+            "start": "82",
+            "end": "84",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "86",
+            "end": "90",
+            "type": "simple_type.long",
+            "subtrees": []
+          },
+          {
+            "start": "93",
+            "end": "96",
+            "type": "simple_expr.long",
+            "subtrees": []
+          }
+        ]
+      }
+    ]
+  }
+}

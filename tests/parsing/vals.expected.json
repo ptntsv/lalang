@@ -1,0 +1,568 @@
+{
+  "source": "vals.la",
+  "root": {
+    "start": "0",
+    "end": "464",
+    "type": "root",
+    "subtrees": [
+      {
+        "start": "0",
+        "end": "24",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "4",
+            "end": "5",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "7",
+            "end": "13",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "16",
+            "end": "24",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "25",
+        "end": "50",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "29",
+            "end": "30",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "32",
+            "end": "38",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "41",
+            "end": "50",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "51",
+        "end": "82",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "55",
+            "end": "56",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "58",
+            "end": "71",
+            "type": "compose_type.tuple2",
+            "subtrees": [
+              {
+                "start": "59",
+                "end": "62",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "64",
+                "end": "70",
+                "type": "simple_type.double",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "74",
+            "end": "82",
+            "type": "tuple2",
+            "subtrees": [
+              {
+                "start": "75",
+                "end": "77",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "79",
+                "end": "81",
+                "type": "simple_expr.int",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "83",
+        "end": "142",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "87",
+            "end": "88",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "90",
+            "end": "119",
+            "type": "compose_type.tuple3",
+            "subtrees": [
+              {
+                "start": "91",
+                "end": "98",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              },
+              {
+                "start": "100",
+                "end": "103",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "105",
+                "end": "118",
+                "type": "compose_type.tuple2",
+                "subtrees": [
+                  {
+                    "start": "106",
+                    "end": "109",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "111",
+                    "end": "117",
+                    "type": "simple_type.double",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "start": "122",
+            "end": "142",
+            "type": "tuple3",
+            "subtrees": [
+              {
+                "start": "123",
+                "end": "127",
+                "type": "simple_expr.true",
+                "subtrees": []
+              },
+              {
+                "start": "129",
+                "end": "131",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "133",
+                "end": "141",
+                "type": "tuple2",
+                "subtrees": [
+                  {
+                    "start": "134",
+                    "end": "136",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "138",
+                    "end": "140",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "143",
+        "end": "165",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "147",
+            "end": "148",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "150",
+            "end": "157",
+            "type": "simple_type.boolean",
+            "subtrees": []
+          },
+          {
+            "start": "160",
+            "end": "165",
+            "type": "simple_expr.false",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "166",
+        "end": "203",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "170",
+            "end": "171",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "173",
+            "end": "185",
+            "type": "compose_type.fun",
+            "subtrees": [
+              {
+                "start": "174",
+                "end": "177",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "181",
+                "end": "184",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "188",
+            "end": "203",
+            "type": "fun",
+            "subtrees": [
+              {
+                "start": "190",
+                "end": "196",
+                "type": "param",
+                "subtrees": [
+                  {
+                    "start": "190",
+                    "end": "191",
+                    "type": "ident",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "193",
+                    "end": "196",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  }
+                ]
+              },
+              {
+                "start": "201",
+                "end": "202",
+                "type": "simple_expr.ref",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "205",
+        "end": "232",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "209",
+            "end": "211",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "213",
+            "end": "219",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "224",
+            "end": "232",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "234",
+        "end": "262",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "240",
+            "end": "242",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "244",
+            "end": "250",
+            "type": "simple_type.double",
+            "subtrees": []
+          },
+          {
+            "start": "253",
+            "end": "262",
+            "type": "simple_expr.double",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "264",
+        "end": "307",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "268",
+            "end": "270",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "274",
+            "end": "290",
+            "type": "compose_type.tuple2",
+            "subtrees": [
+              {
+                "start": "275",
+                "end": "278",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "283",
+                "end": "289",
+                "type": "simple_type.double",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "295",
+            "end": "307",
+            "type": "tuple2",
+            "subtrees": [
+              {
+                "start": "296",
+                "end": "298",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "304",
+                "end": "306",
+                "type": "simple_expr.int",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "309",
+        "end": "382",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "313",
+            "end": "315",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "317",
+            "end": "350",
+            "type": "compose_type.tuple3",
+            "subtrees": [
+              {
+                "start": "318",
+                "end": "325",
+                "type": "simple_type.boolean",
+                "subtrees": []
+              },
+              {
+                "start": "327",
+                "end": "330",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "336",
+                "end": "349",
+                "type": "compose_type.tuple2",
+                "subtrees": [
+                  {
+                    "start": "337",
+                    "end": "340",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "342",
+                    "end": "348",
+                    "type": "simple_type.double",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "start": "355",
+            "end": "382",
+            "type": "tuple3",
+            "subtrees": [
+              {
+                "start": "359",
+                "end": "363",
+                "type": "simple_expr.true",
+                "subtrees": []
+              },
+              {
+                "start": "365",
+                "end": "367",
+                "type": "simple_expr.int",
+                "subtrees": []
+              },
+              {
+                "start": "369",
+                "end": "381",
+                "type": "tuple2",
+                "subtrees": [
+                  {
+                    "start": "370",
+                    "end": "372",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "378",
+                    "end": "380",
+                    "type": "simple_expr.int",
+                    "subtrees": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": "384",
+        "end": "418",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "390",
+            "end": "392",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "399",
+            "end": "406",
+            "type": "simple_type.boolean",
+            "subtrees": []
+          },
+          {
+            "start": "413",
+            "end": "418",
+            "type": "simple_expr.false",
+            "subtrees": []
+          }
+        ]
+      },
+      {
+        "start": "420",
+        "end": "464",
+        "type": "val_def",
+        "subtrees": [
+          {
+            "start": "424",
+            "end": "426",
+            "type": "ident",
+            "subtrees": []
+          },
+          {
+            "start": "428",
+            "end": "440",
+            "type": "compose_type.fun",
+            "subtrees": [
+              {
+                "start": "429",
+                "end": "432",
+                "type": "simple_type.int",
+                "subtrees": []
+              },
+              {
+                "start": "436",
+                "end": "439",
+                "type": "simple_type.int",
+                "subtrees": []
+              }
+            ]
+          },
+          {
+            "start": "445",
+            "end": "464",
+            "type": "fun",
+            "subtrees": [
+              {
+                "start": "447",
+                "end": "453",
+                "type": "param",
+                "subtrees": [
+                  {
+                    "start": "447",
+                    "end": "448",
+                    "type": "ident",
+                    "subtrees": []
+                  },
+                  {
+                    "start": "450",
+                    "end": "453",
+                    "type": "simple_type.int",
+                    "subtrees": []
+                  }
+                ]
+              },
+              {
+                "start": "462",
+                "end": "463",
+                "type": "simple_expr.ref",
+                "subtrees": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+#!/usr/bin/env sh
+
+REPO_DIR="$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
+
+source $REPO_DIR/test-env
+
+$BUILD_CMD
+
+TESTSUITE=$1
+
+usage() {
+    echo "usage: run-tests [command]
+  command:
+    parsing               Run parsing tests
+    semantic-analysis     Run semantic analysis tests
+    translation           Run source-to-source translation tests
+    advanced-translation  Run advanced translation tests
+"
+}
+
+test_parsing() {
+    if ! command -v jd >/dev/null 2>&1; then
+        echo "\"jd\" command is required to run \"parsing\" testsuite"
+        exit 1
+    fi
+
+    TESTS_DIR=$REPO_DIR/tests/parsing
+    for test in $TESTS_DIR/*.la; do
+		# echo "Launching test: " $test
+        tmp="${test%.*}"
+        outName=$tmp.actual.json
+        expectedName=$tmp.expected.json
+
+        $LA_PARSING_COMMAND $test $outName || exit $?
+        jd $outName $expectedName || exit $?
+    done
+
+    TESTS_DIR=$REPO_DIR/tests/parsing/error-handling
+    for test in $TESTS_DIR/*.la; do
+		# echo "Launching error-handling test: " $test
+        tmp="${test%.*}"
+        outName=$tmp.actual.json
+        $LA_PARSING_COMMAND $test $outName && exit $?
+    done
+}
+
+test_semantic_analysis() {
+    TESTS_DIR=$REPO_DIR/tests/semantic-analysis/negative
+    for test in $TESTS_DIR/*.la; do
+		echo $test
+        $LA_SEMANTICS_COMMAND $test || exit $?
+    done
+
+    TESTS_DIR=$REPO_DIR/tests/semantic-analysis/positive
+    for test in $TESTS_DIR/*.la; do
+		echo $test
+        $LA_SEMANTICS_COMMAND $test && exit $?
+    done
+}
+
+test_translation() {
+    TESTS_DIR=$REPO_DIR/tests/translation
+    for test in $TESTS_DIR/*.la; do
+        tmp="${test%.*}"
+        outName=$tmp.cpp
+        exeName=$tmp.exe
+        outActual=$tmp.actual.out
+        $LA_TRANSLATOR_COMMAND $test $outName || exit $?
+		g++ $outName -o $exeName || exit $?
+        # $COMPILER_COMMAND $outName $exeName || exit $?
+        # Behaviour compliance checks will be soon
+    done
+}
+
+test_advanced_translation() {
+    TESTS_DIR=$REPO_DIR/tests/advanced-translation
+    for test in $TESTS_DIR/*.la; do
+        tmp="${test%.*}"
+        outName=$tmp.cpp
+        exeName=$tmp.exe
+        outActual=$tmp.actual.out
+        $LA_TRANSLATOR_COMMAND $test $outName || exit $?
+		g++ $outName -o $exeName || exit $?
+        # $COMPILER_COMMAND $outName $exeName || exit $?
+        # Behaviour compliance checks will be soon
+    done
+}
+
+case $TESTSUITE in
+  "")
+    usage
+    exit 1
+    ;;
+  parsing)
+    test_parsing
+    ;;
+  semantic-analysis)
+    test_semantic_analysis
+    ;;
+  translation)
+    test_translation
+    ;;
+  advanced-translation)
+    test_advanced_translation
+    ;;
+  *)
+      echo "Unknown command \"$TESTSUITE\""
+      usage
+      exit 1
+    ;;
+esac

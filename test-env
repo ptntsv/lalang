@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+BUILD_DIR="$PWD/build"
+BUILD_CMD="make -C $BUILD_DIR -j 8"
+LA_PARSING_COMMAND=$BUILD_DIR"/main parsing "
+
+LA_SEMANTICS_COMMAND=$BUILD_DIR"/main semantic-analysis "
+
+LA_TRANSLATOR_COMMAND=$BUILD_DIR"/main translation "
+
